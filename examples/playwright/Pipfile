@@ -1,11 +1,12 @@
 [packages]
 pytest = "==9.1.1"
 pytest-xdist = "==3.8.0"
-pytest-playwright = "==0.8.0"
+pytest-playwright = "==0.10.0"
+# Sauce Labs supports Playwright up to 1.61.
 playwright = "==1.61.0"
-requests = "==2.34.2"
+saucelabs-playwright = "==1.0.0b1"
 
 [scripts]
-playwright-tests = "pytest -n8 --dist=loadfile ."
+playwright-tests = "pytest -n8 ."
 
 [dev-packages]

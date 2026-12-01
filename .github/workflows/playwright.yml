@@ -41,7 +41,6 @@ jobs:
         run: pipenv install --python "${{ steps.setup-python.outputs.python-path }}"
       - name: Run Playwright examples
         env:
-          TARGET: sauce
           SAUCE_USERNAME: ${{ secrets.SAUCE_USERNAME }}
           SAUCE_ACCESS_KEY: ${{ secrets.SAUCE_ACCESS_KEY }}
         run: pipenv run playwright-tests --junitxml=test-results.xml
