@@ -6,6 +6,6 @@ playwright = "==1.65.2"
 saucelabs-playwright = "==1.0.0b1"
 
 [scripts]
-playwright-tests = "pytest -n8 ."
+playwright-tests = "pytest -nauto ."
 
 [dev-packages]
