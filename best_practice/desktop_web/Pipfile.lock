@@ -1,7 +1,7 @@
 {
     "_meta": {
         "hash": {
-            "sha256": "81a691c101f7d8fcf2f6c4a1a9192b8d8dcb05576101a071c25c31530adbd7df"
+            "sha256": "00d1029b32c558a575845ee8005bffa07d877ae5f697c41cfb3680255639244f"
         },
         "pipfile-spec": 6,
         "requires": {},
@@ -123,12 +123,12 @@
         },
         "selenium": {
             "hashes": [
-                "sha256:8345ac0da0f62171f234baf4e2f7b85a92a5aafa47f9a5be281e3a94137dcd7a",
-                "sha256:ed5ad5a8c77372ac824ed736ac627d02f41c5bf38be33467f15aaf5a4e038888"
+                "sha256:330fc27cf9656281f1bff4ccfa85ec902600fd0efc58afeba0d48491540e1bfd",
+                "sha256:3fe8cd8ecf5412335ae3947d01f8dd304a1697871af2f09d0387ea614deb1844"
             ],
             "index": "pypi",
             "markers": "python_version >= '3.10'",
-            "version": "==4.54.0"
+            "version": "==4.55.0"
         },
         "sniffio": {
             "hashes": [
