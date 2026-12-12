@@ -1,7 +1,7 @@
 {
     "_meta": {
         "hash": {
-            "sha256": "f8bdfccdd3a2f938a7e285fa857975ce6f01c5cd9a444e2797575fe242a2c24a"
+            "sha256": "c783daea9bf209be90c89e769558567c220429794541cd172288fe4fd507329f"
         },
         "pipfile-spec": 6,
         "requires": {},
@@ -123,12 +123,12 @@
         },
         "pytest-xdist": {
             "hashes": [
-                "sha256:202ca578cfeb7370784a8c33d6d05bc6e13b4f25b5053c30a152269fd10f0b88",
-                "sha256:7e578125ec9bc6050861aa93f2d59f1d8d085595d6551c2c90b6f4fad8d3a9f1"
+                "sha256:be6fc4abb8221993f209b7b10ff02a00c98c42b14cf891b917bd56910ac2d1c8",
+                "sha256:e382b84c0dbd00d6183b03ca2e10a1f39778e0fadc9f36a50096417bbb577186"
             ],
             "index": "pypi",
-            "markers": "python_version >= '3.9'",
-            "version": "==3.8.0"
+            "markers": "python_version >= '3.10'",
+            "version": "==3.9.0"
         },
         "selenium": {
             "hashes": [
