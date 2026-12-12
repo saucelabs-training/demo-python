@@ -1,7 +1,7 @@
 {
     "_meta": {
         "hash": {
-            "sha256": "b63acaf2b0f093a238109498e4acf974c6fdaef60dbc526db60c4bf219571205"
+            "sha256": "f8bdfccdd3a2f938a7e285fa857975ce6f01c5cd9a444e2797575fe242a2c24a"
         },
         "pipfile-spec": 6,
         "requires": {},
@@ -16,12 +16,12 @@
     "default": {
         "appium-python-client": {
             "hashes": [
-                "sha256:21f717b3beaf19966664432c2649d0414b5bc0b76950403047a1f8b2219a8dc3",
-                "sha256:6536ab428da89440cb9616d66089983bfd36a3de5d2f2124f7868efee18eb0b3"
+                "sha256:14b95d819375b0c393d6a715899c97263783560f3e34769e8f857ecd2732857b",
+                "sha256:623cbf4647bf3fab293bd0f1078a18973e27773b4bda896c2bed7a051ecf40a6"
             ],
             "index": "pypi",
             "markers": "python_version >= '3.10'",
-            "version": "==6.7.0"
+            "version": "==6.7.6"
         },
         "attrs": {
             "hashes": [
@@ -57,11 +57,11 @@
         },
         "idna": {
             "hashes": [
-                "sha256:a7db850025b95ded1eae8a46181a1a6c56c92c96f0e2b005d9ff8dc0210cab44",
-                "sha256:ab7ae7122974553370f0bdb919e1a960b2cd1bc1ef0276416d896db81c14582c"
+                "sha256:136575f565152762663bf6bd8c7f11b78fc2e31c9b7bc2305c5a7bc61b7788ed",
+                "sha256:31a31af1332d71003834bba75d6ace36b5c68932a27e803d745d3fb0e78988e4"
             ],
-            "markers": "python_version >= '3.9'",
-            "version": "==3.20"
+            "markers": "python_version >= '3.10'",
+            "version": "==3.22"
         },
         "iniconfig": {
             "hashes": [
@@ -132,11 +132,11 @@
         },
         "selenium": {
             "hashes": [
-                "sha256:8345ac0da0f62171f234baf4e2f7b85a92a5aafa47f9a5be281e3a94137dcd7a",
-                "sha256:ed5ad5a8c77372ac824ed736ac627d02f41c5bf38be33467f15aaf5a4e038888"
+                "sha256:330fc27cf9656281f1bff4ccfa85ec902600fd0efc58afeba0d48491540e1bfd",
+                "sha256:3fe8cd8ecf5412335ae3947d01f8dd304a1697871af2f09d0387ea614deb1844"
             ],
             "markers": "python_version >= '3.10'",
-            "version": "==4.54.0"
+            "version": "==4.55.0"
         },
         "sniffio": {
             "hashes": [
