@@ -1,7 +1,7 @@
 {
     "_meta": {
         "hash": {
-            "sha256": "84d483aa7b3c2258ab5f4e437240c1fe191112a4053060780e17ca3751cbfd32"
+            "sha256": "ccd5f2dbe8e596e4f175e92e1834d604427f9b2ad0d72f12ab8869fcd89e77bb"
         },
         "pipfile-spec": 6,
         "requires": {},
@@ -16,12 +16,12 @@
     "default": {
         "appium-python-client": {
             "hashes": [
-                "sha256:01bdf0e58eabe85ee37e90c3d5567fa2f4c4cb9ecd22440662465aa03d4c829b",
-                "sha256:5dd04e8d3acbc30856d0a9139419f7dd94dfab1b9b63ae4ba7d854f43c3cd131"
+                "sha256:3ed51c1721efc638ac8d4a48bee7189224b1019e8e2fa758ac2e212fce290493",
+                "sha256:64c7cbec866b4655b1c186cfa4b119e4819dc74a3b1d006b233cc91c493ee966"
             ],
             "index": "pypi",
             "markers": "python_version >= '3.10'",
-            "version": "==6.7.11"
+            "version": "==6.7.12"
         },
         "attrs": {
             "hashes": [
