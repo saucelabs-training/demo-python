@@ -2,7 +2,7 @@
 pytest = "==9.2.0"
 pytest-xdist = "==3.9.0"
 selenium = "==4.55.0"
-Appium-Python-Client = "==6.7.11"
+Appium-Python-Client = "==6.7.12"
 pytest-rerunfailures = "==16.7"
 
 [scripts]
