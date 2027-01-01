@@ -1,7 +1,7 @@
 {
     "_meta": {
         "hash": {
-            "sha256": "9272df6f138c1b05798cbe3666d5154d527f551d30bc6e6b63138a902c64da4a"
+            "sha256": "1403b90e761d520f0dd17c874bb6b5544113c4ab1256bf9788e673de77315f24"
         },
         "pipfile-spec": 6,
         "requires": {},
@@ -16,20 +16,20 @@
     "default": {
         "appium-python-client": {
             "hashes": [
-                "sha256:0cd098a849bff4b5b7937596e7d56ff8a8565a7d3eb4fe99d4587209a0ac3aca",
-                "sha256:a5fdd621fe8eec270e478bff68f65218a0135d04f21b5e74dd17637ef4a2a3fa"
+                "sha256:1fb1ef85f1cc2ffdb5109e9fe46a5af0bc88c12f1f0264c36522b9b240774cb0",
+                "sha256:b868f18c8c21539fb25b98f1da1a7bc02305a34219e558dfe945ab08f2865ebd"
             ],
             "index": "pypi",
             "markers": "python_version >= '3.10'",
-            "version": "==6.8.7"
+            "version": "==6.8.9"
         },
         "attrs": {
             "hashes": [
-                "sha256:c647aa4a12dfbad9333ca4e71fe62ddc36f4e63b2d260a37a8b83d2f043ac309",
-                "sha256:d03ceb89cb322a8fd706d4fb91940737b6642aa36998fe130a9bc96c985eff32"
+                "sha256:6e19876ece1d8bd5020d0b66478b4142e1e24ba33a98e56124f3fec104b5fcb2",
+                "sha256:8ce5fc34601b12750c76ec11f80e940ae90a292b2f881d7f20a2a5a7a6a5f410"
             ],
-            "markers": "python_version >= '3.9'",
-            "version": "==26.1.0"
+            "markers": "python_version >= '3.10'",
+            "version": "==26.2.0"
         },
         "certifi": {
             "hashes": [
